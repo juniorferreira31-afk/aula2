@@ -1,0 +1,49 @@
+.menu {
+    text-align: center;
+}
+img{
+    width: 50%;
+    height: 50%;
+}
+.content{
+    text-align: center;
+}
+.content2{
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .menu {
+        text-align: center;
+    }
+    .content{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-items: center;
+    }
+    .content2{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-items: center;
+    }
+
+}
+@media (min-width: 1024px) {
+    .menu {
+        display: flex;
+        justify-content: space-around;
+        background-color: aqua;
+    }
+    .content{
+        text-align: center;
+        justify-items: center;
+    }
+    .content2{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        justify-items: center;
+    }
+
+
+
+}
